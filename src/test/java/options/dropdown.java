@@ -39,7 +39,7 @@ public class dropdown {
 		
 		
 		
-		driver.get("https://the-internet.herokuapp.com/");
+		driver.get("https://the-internet.heroapp.com/");
 		String ExpectedUrl = "https://the-internet.herokuapp.com/";
 		Assert.assertEquals(driver.getCurrentUrl(), ExpectedUrl, "home page url is not directed properly");
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
