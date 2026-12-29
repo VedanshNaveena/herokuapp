@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Dropdown Test Suite">
+    <test name="Disabled Placeholder Test">
+        <classes>
+            <class name="options.dropdown">
+                <methods>
+                    <include name="verifyDisabledPlaceholderCannotBeSelected"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
