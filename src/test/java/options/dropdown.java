@@ -56,5 +56,27 @@ public class dropdown {
 		
 		
 	}
+	
+	@Test
+	public void openABPage() {
+		
+		ChromeOptions options = new ChromeOptions();
+		options.addArguments("--incognito");
+		options.addArguments("--window-size=1920,1080");
+
+		options.setExperimentalOption("excludeSwitches", Collections.singletonList("enable-automation"));
+
+		WebDriverManager.chromedriver().setup();
+
+		WebDriver driver = new ChromeDriver(options);
+		
+		driver.manage().timeouts()
+        .pageLoadTimeout(Duration.ofSeconds(60));
+
+		driver.get("https://the-internet.herokuapp.com/abtest");
+		
+          		
+		
+	}
 
 }
