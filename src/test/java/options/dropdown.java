@@ -85,7 +85,14 @@ public class dropdown {
 		
 	}
 	
-	public void addCustomer() {
+
+	public void searchCustomers() {
+
+		
+		
+	}
+		public void addCustomer() {
+
 		
 		
 	}
